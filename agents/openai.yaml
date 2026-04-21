@@ -1,0 +1,4 @@
+interface:
+  display_name: "korean-prompt-corrector"
+  short_description: "한국어 프롬프트의 구조적 모호성을 감지하고 4단계 HARD GATE 프로토콜로 교정본을 생성"
+  default_prompt: "Use $korean-prompt-corrector to detect and fix structural ambiguity in this Korean prompt."
